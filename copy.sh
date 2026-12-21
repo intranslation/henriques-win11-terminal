@@ -1,9 +1,14 @@
 #!/usr/bin/env bash
 DOT="$(cd "$(dirname "$0")" && pwd)"
 
-save() { mkdir -p "$(dirname "$DOT/$2")"; cp -r "$1" "$DOT/$2"; echo "saved $2"; }
+save() {
+  [ -e "$1" ] || { echo "skipped $2 (not found: $1)"; return; }
+  mkdir -p "$(dirname "$DOT/$2")"
+  cp -r "$1" "$DOT/$2" && echo "saved $2"
+}
 
-save ~/.config/wezterm/wezterm.lua    wezterm/wezterm.lua
+save ~/.wezterm.lua                     wezterm/.wezterm.lua
+save ~/.config/starship.toml           starship/starship.toml
 save ~/.config/ttt/settings.json      ttt/settings.json
 save ~/.config/ttt/keybindings.json   ttt/keybindings.json
 save ~/.config/ttt/themes             ttt/
