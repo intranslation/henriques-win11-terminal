@@ -1,0 +1,57 @@
+# herdr sidebar styling: Gruvbox sidebar, agent tree under each space, metrics block, bottom tab bar.
+# Needs tree-sync.py running (see README.md).
+
+[theme]
+name = "gruvbox"
+auto_switch = false
+
+[theme.custom]
+sidebar_bg = "#1d2021"
+active_row_bg = "#3c3836"
+selection_bg = "#504945"
+accent = "#fe8019"
+
+[ui]
+status_indicators = "symbols"
+sidebar_width = 38
+agent_panel_sort = "spaces"
+tab_bar_position = "bottom"
+tab_bar_right = [
+  { type = "zoom" },
+  { type = "hostname" },
+  { type = "datetime", format = "%a %d %b %H:%M" },
+]
+tab_bar_right_separator = " · "
+
+[ui.sidebar.spaces]
+row_gap = 1
+rows = [
+  ["state_icon", { token = "workspace", fg = "#ebdbb2", bold = true }, { token = "branch", fg = "#8ec07c" }, { token = "git_status", dim = true }, { token = "$wait", fg = "#fb4934", bold = true }],
+  [{ token = "$a1", fg = "#ebdbb2", rules = [{ contains = "◑", fg = "#fabd2f", bold = true }, { contains = "●", fg = "#b8bb26", bold = true }, { contains = "▲", fg = "#fb4934", bold = true }, { contains = "○", fg = "#a89984" }] }],
+  [{ token = "$t1", fg = "#ebdbb2" }],
+  [{ token = "$i1", fg = "#83a598", dim = true }],
+  [{ token = "$s1", fg = "#665c54" }],
+  [{ token = "$a2", fg = "#ebdbb2", rules = [{ contains = "◑", fg = "#fabd2f", bold = true }, { contains = "●", fg = "#b8bb26", bold = true }, { contains = "▲", fg = "#fb4934", bold = true }, { contains = "○", fg = "#a89984" }] }],
+  [{ token = "$t2", fg = "#ebdbb2" }],
+  [{ token = "$i2", fg = "#83a598", dim = true }],
+  [{ token = "$s2", fg = "#665c54" }],
+  [{ token = "$a3", fg = "#ebdbb2", rules = [{ contains = "◑", fg = "#fabd2f", bold = true }, { contains = "●", fg = "#b8bb26", bold = true }, { contains = "▲", fg = "#fb4934", bold = true }, { contains = "○", fg = "#a89984" }] }],
+  [{ token = "$t3", fg = "#ebdbb2" }],
+  [{ token = "$i3", fg = "#83a598", dim = true }],
+  [{ token = "$s3", fg = "#665c54" }],
+  [{ token = "$a4", fg = "#ebdbb2", rules = [{ contains = "◑", fg = "#fabd2f", bold = true }, { contains = "●", fg = "#b8bb26", bold = true }, { contains = "▲", fg = "#fb4934", bold = true }, { contains = "○", fg = "#a89984" }] }],
+  [{ token = "$t4", fg = "#ebdbb2" }],
+  [{ token = "$i4", fg = "#83a598", dim = true }],
+]
+
+[ui.sidebar.agents]
+row_gap = 0
+rows = [
+  [{ token = "$nh", fg = "#fe8019", bold = true }],
+  [{ token = "$m1", fg = "#ebdbb2", rules = [{ contains = "◉", fg = "#fb4934", bold = true }, { contains = "◐", fg = "#fabd2f" }, { contains = "●", fg = "#b8bb26" }] }],
+  [{ token = "$m2", fg = "#ebdbb2", rules = [{ contains = "◉", fg = "#fb4934", bold = true }, { contains = "◐", fg = "#fabd2f" }, { contains = "●", fg = "#b8bb26" }] }],
+  [{ token = "$m3", fg = "#ebdbb2", rules = [{ contains = "◉", fg = "#fb4934", bold = true }, { contains = "◐", fg = "#fabd2f" }, { contains = "●", fg = "#b8bb26" }] }],
+  [{ token = "$m4", fg = "#ebdbb2", rules = [{ contains = "◉", fg = "#fb4934", bold = true }, { contains = "◐", fg = "#fabd2f" }, { contains = "●", fg = "#b8bb26" }] }],
+  [{ token = "$m5", fg = "#ebdbb2", rules = [{ contains = "◉", fg = "#fb4934", bold = true }, { contains = "◐", fg = "#fabd2f" }, { contains = "●", fg = "#b8bb26" }] }],
+  [{ token = "$m6", fg = "#ebdbb2", rules = [{ contains = "◉", fg = "#fb4934", bold = true }, { contains = "◐", fg = "#fabd2f" }, { contains = "●", fg = "#b8bb26" }] }],
+]
