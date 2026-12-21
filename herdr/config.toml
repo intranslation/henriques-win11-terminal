@@ -1,0 +1,14 @@
+onboarding = false
+
+[ui]
+status_indicators = "symbols"
+
+[ui.sound]
+enabled = true
+
+[ui.toast]
+delivery = "system"
+
+[terminal]
+default_shell = 'C:\Program Files\Git\bin\bash.exe'
+shell_mode = "login"

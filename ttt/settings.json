@@ -1,0 +1,163 @@
+{
+  "debug": {
+    "adapters": {}
+  },
+  "version": 1,
+  "theme": "19-synthwave",
+  "links": {
+    "native": false
+  },
+  "appearance": {
+    "icons": "none",
+    "scrollbarGlyphs": "blocks",
+    "colorDepth": "auto",
+    "pointerShapes": true,
+    "highlightActiveGroupBorder": true,
+    "highlightDividers": true,
+    "animations": false,
+    "animationDuration": 150
+  },
+  "editor": {
+    "autoClosing": {
+      "brackets": false,
+      "quotes": false,
+      "skipClosing": true,
+      "deletePairs": true,
+      "inStrings": false,
+      "plainText": false
+    },
+    "autoSurround": {
+      "enabled": true
+    },
+    "tabSize": 4,
+    "insertSpaces": true,
+    "wordWrap": false,
+    "wordWrapColumn": 0,
+    "wordWrapBreak": "word",
+    "indentGuides": false,
+    "scrollLines": 0,
+    "languageOverrides": {
+      "markdown": {
+        "wordWrap": true
+      }
+    },
+    "mergeConflictView": "two-column",
+    "mergeToolbarPosition": "top-right",
+    "diffMode": "split",
+    "diffContext": "changes",
+    "diffWordWrap": false,
+    "diffHighContrast": false,
+    "diffEmphasizeCollapsedRows": false,
+    "diffSigns": false,
+    "diffSignsColor": true,
+    "diffGutterHighlight": true,
+    "diffColorGutterNumbers": false,
+    "diffScrollbarGitMarks": false,
+    "lineNumbers": true,
+    "selectionStyle": "background",
+    "formatOnSave": false,
+    "insertFinalNewline": true,
+    "trimTrailingWhitespace": false,
+    "focusOnOpen": false,
+    "tabBarStyle": "extended",
+    "gutterStyle": "compact",
+    "borderStyle": "rounded",
+    "bracketPairColorization": false,
+    "fullLineSelection": false,
+    "menuBar": false,
+    "transparentBackground": true,
+    "saveAllOnQuit": false,
+    "saveAllOnQuitExceptUnnamed": false,
+    "restoreTabs": false
+  },
+  "keyboard": {
+    "modifierKey": "control"
+  },
+  "quickOpen": {
+    "showHidden": false,
+    "showGitIgnored": false
+  },
+  "search": {
+    "debounce": 350
+  },
+  "explorer": {
+    "showHidden": true,
+    "showGitIgnored": true,
+    "gitStatusColors": true,
+    "dimStagedGitColors": false,
+    "autoReveal": false,
+    "compactFolders": true,
+    "useTrash": true
+  },
+  "sidebar": {
+    "tabStyle": "label"
+  },
+  "git": {
+    "fileView": "list",
+    "pollInterval": 5
+  },
+  "terminal": {
+    "scrollback": 1000,
+    "selectionStyle": "background",
+    "ctrlVPastes": true,
+    "forwardShortcuts": false,
+    "padding_x": 1,
+    "shellIntegration": true
+  },
+  "lsp": {
+    "servers": {
+      "bash": {
+        "command": [
+          "bash-language-server",
+          "start"
+        ],
+        "languages": {
+          ".bash": "bash",
+          ".sh": "sh"
+        }
+      },
+      "markdown": {
+        "command": [
+          "marksman",
+          "server"
+        ]
+      },
+      "python": {
+        "command": [
+          "pyright-langserver",
+          "--stdio"
+        ]
+      }
+    },
+    "saveOnRename": false,
+    "hoverDelay": 500,
+    "notifyAvailability": false
+  },
+  "autocomplete": {
+    "enabled": true,
+    "autoSuggest": true,
+    "pathCompletion": true,
+    "absolutePathCompletion": false,
+    "debounce": 150,
+    "signatureHelp": true
+  },
+  "markdown": {
+    "wrapWidth": 80,
+    "rememberViewState": true
+  },
+  "image": {
+    "protocol": "auto"
+  },
+  "plugins": {
+    "selectionStyle": "invert"
+  },
+  "formatters": {
+    "bash": "shfmt -filename {file}",
+    "htm": "prettier --stdin-filepath {file}",
+    "html": "prettier --stdin-filepath {file}",
+    "json": "prettier --stdin-filepath {file}",
+    "jsonc": "prettier --stdin-filepath {file}",
+    "lua": "stylua --stdin-filepath {file} -",
+    "sh": "shfmt -filename {file}"
+  }
+}
